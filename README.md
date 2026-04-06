@@ -15,12 +15,12 @@
 
 I'm a passionate **Full-Stack Developer** based in Nepal, specializing in building clean, scalable, and user-centric web applications. I bridge thoughtful UI design with robust backend architecture — turning ideas into production-ready products.
 
-- 🔭 Currently building full-stack apps with **React**, **Laravel**, and **Tailwind CSS**
-- 🚀 Experienced with **Laravel Breeze** for seamless authentication scaffolding across frontend & backend
-- 🌱 Exploring **Next.js**, advanced API design, and modern deployment workflows
-- 🤝 Open to collaborating on **open-source projects** and **meaningful startups**
-- 💬 Ask me anything about **React**, **Laravel**, **PHP**, or **web architecture**
-- 📬 Reach me at: [isnehamanandhar.com.np](https://isnehamanandhar.com.np)
+-  Currently building full-stack apps with **React**, **Laravel**, and **Tailwind CSS**
+-  Experienced with **Laravel Breeze** for seamless authentication scaffolding across frontend & backend
+-  Exploring **Node.js**, advanced API design, and modern deployment workflows
+- Open to collaborating on **open-source projects** and **meaningful startups**
+- Ask me anything about **React**, **Laravel**, **PHP**, or **web architecture**
+- Reach me at: [isnehamanandhar.com.np](https://isnehamanandhar.com.np)
 
 ---
 
