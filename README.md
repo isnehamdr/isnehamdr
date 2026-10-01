@@ -68,8 +68,13 @@ I'm a passionate **Full-Stack Developer** based in Nepal, specializing in buildi
 
 | Project | Description | Stack |
 |---------|-------------|-------|
+| [**MicroandMega**](https://github.com/isnehamdr/MicroandMega) | security / ecommerce | Laravel, PHP |
+| [**SuchiKhabarNewsPortal**](https://github.com/isnehamdr/SuchiKhabarNewsPortal) | NewsReport / Newsportal | Laravel, PHP |
+| [**ClothingStore**](https://github.com/isnehamdr/ClothingStore-FullStack) | Fashion / ecommerce | Laravel, PHP |
+| [**HarnessZipline**](https://github.com/isnehamdr/HarnessZipline) | Adventure / Booking Platform | Laravel, PHP |
+| [**steallHotel**](https://github.com/isnehamdr/MicroandMega) | Hospitality / Booking Platform | Laravel, PHP |
+
 | [**Backtonature**](https://github.com/isnehamdr/Backtonature) | Nature-themed web experience | Laravel, React |
-| [**Aaramkunj**](https://github.com/isnehamdr/aaramkunj) | Hospitality / stay booking platform | Laravel, PHP |
 | [**AlpineSpring PKR**](https://github.com/isnehamdr/AlpineSpringpkr) | Alpine resort project | JavaScript |
 | [**Travel**](https://github.com/isnehamdr/travel) | Travel & exploration web app | JavaScript |
 
