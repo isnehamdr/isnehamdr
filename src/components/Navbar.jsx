@@ -149,6 +149,7 @@
 
 // export default Navbar
 
+
 import React, { useState, useRef, useEffect, useLayoutEffect } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -174,7 +175,7 @@ const Navbar = () => {
   const exploreRef = useRef(null)
   const tl = useRef(null)
 
-  // Navbar entrance: replays every time the navbar comes back into view
+  // Navbar entrance: plays once on first view, never replays or reverses
   useLayoutEffect(() => {
     const mm = gsap.matchMedia(headerRef)
 
@@ -194,17 +195,11 @@ const Navbar = () => {
           '-=0.8'
         )
 
-      const play = () => entrance.restart()
-      const reset = () => entrance.pause(0)
-
       ScrollTrigger.create({
         trigger: headerRef.current,
         start: 'top 90%',
-        end: 'bottom top',
-        onEnter: play,
-        onEnterBack: play,
-        onLeave: reset,
-        onLeaveBack: reset,
+        once: true,
+        onEnter: () => entrance.play(),
       })
     })
 

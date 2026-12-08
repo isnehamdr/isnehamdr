@@ -97,6 +97,9 @@
 
 // export default Organizeyourtrip
 
+
+
+
 import React, { useRef, useLayoutEffect } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -230,7 +233,7 @@ const Organizeyourtrip = () => {
 
     // Skipped entirely when the visitor prefers reduced motion
     mm.add('(prefers-reduced-motion: no-preference)', () => {
-      /* ---------- Scroll-in entrance (replays every time) ---------- */
+      /* ---------- Scroll-in entrance (plays once, never reverses) ---------- */
       const tl = gsap
         .timeline({ paused: true, defaults: { ease: 'power4.out' } })
         .from('[data-word]', { yPercent: 110, duration: 1, stagger: 0.08 })
@@ -245,17 +248,11 @@ const Organizeyourtrip = () => {
           '-=0.8'
         )
 
-      const play = () => tl.restart()
-      const reset = () => tl.pause(0)
-
       ScrollTrigger.create({
         trigger: sectionRef.current,
         start: 'top 75%',
-        end: 'bottom top',
-        onEnter: play,
-        onEnterBack: play,
-        onLeave: reset,
-        onLeaveBack: reset,
+        once: true,
+        onEnter: () => tl.play(),
       })
 
       /* ---------- Unique hover animation per icon ---------- */

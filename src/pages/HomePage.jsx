@@ -5,6 +5,9 @@ import Packages from '../components/Packages'
 import Accommodation from '../components/Accommodation'
 import Gallery from '../components/Gallery'
 import Testimonials from '../components/Testimonials'
+import WhyChooseUs from '../components/WhyChooseUs'
+import Enquiry from '../components/Enquiry'
+import FAQ from '../components/FAQ'
 
 const HomePage = () => {
   return (
@@ -12,10 +15,14 @@ const HomePage = () => {
     
     <Hero/>
     <Organizeyourtrip/>
+    
     <Packages/>
+    <WhyChooseUs/>
+     <Gallery/>
     <Accommodation/>
-    <Gallery/>
     <Testimonials/>
+    <FAQ/>
+    <Enquiry/>
     
     </>
   )

@@ -75,7 +75,6 @@
 
 // export default Hero
 
-
 import React, { useRef, useLayoutEffect } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -103,81 +102,72 @@ const Hero = () => {
   const sectionRef = useRef(null)
   const imageWrapRef = useRef(null)
 
- useLayoutEffect(() => {
-  const mm = gsap.matchMedia(sectionRef)
+  useLayoutEffect(() => {
+    const mm = gsap.matchMedia(sectionRef)
 
-  mm.add('(prefers-reduced-motion: no-preference)', () => {
-    // Looping arrow nudge, created once and started/stopped with the timeline
-    const arrowTween = gsap.to('[data-arrow]', {
-      y: 4,
-      duration: 0.8,
-      repeat: -1,
-      yoyo: true,
-      ease: 'sine.inOut',
-      paused: true,
-    })
+    mm.add('(prefers-reduced-motion: no-preference)', () => {
+      // Looping arrow nudge, started when the entrance timeline finishes
+      const arrowTween = gsap.to('[data-arrow]', {
+        y: 4,
+        duration: 0.8,
+        repeat: -1,
+        yoyo: true,
+        ease: 'sine.inOut',
+        paused: true,
+      })
 
-    // Entrance timeline, built paused so the trigger controls it
-    const tl = gsap
-      .timeline({ paused: true, defaults: { ease: 'power4.out' } })
-      .from('[data-word]', { yPercent: 110, duration: 1, stagger: 0.08 })
-      .from('[data-para]', { y: 24, opacity: 0, duration: 0.9 }, '-=0.6')
-      .fromTo(
-        '[data-img-wrap]',
-        { clipPath: 'inset(0% 0% 0% 100%)' },
-        { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.3, ease: 'power3.inOut' },
-        '-=0.7'
-      )
-      .fromTo(
+      // Entrance timeline, built paused so the trigger controls it
+      const tl = gsap
+        .timeline({ paused: true, defaults: { ease: 'power4.out' } })
+        .from('[data-word]', { yPercent: 110, duration: 1, stagger: 0.08 })
+        .from('[data-para]', { y: 24, opacity: 0, duration: 0.9 }, '-=0.6')
+        .fromTo(
+          '[data-img-wrap]',
+          { clipPath: 'inset(0% 0% 0% 100%)' },
+          { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.3, ease: 'power3.inOut' },
+          '-=0.7'
+        )
+        .fromTo(
+          '[data-img]',
+          { scale: 1.35 },
+          { scale: 1.15, duration: 1.6, ease: 'power2.out' },
+          '<'
+        )
+        .from(
+          '[data-stripe]',
+          { scaleY: 0, transformOrigin: 'top center', duration: 0.9, stagger: 0.12 },
+          '-=0.8'
+        )
+        .from('[data-scroll]', { y: 20, opacity: 0, duration: 0.7 }, '-=0.4')
+        .add(() => arrowTween.play())
+
+      // Plays once the first time the hero comes into view, never replays or reverses
+      ScrollTrigger.create({
+        trigger: sectionRef.current,
+        start: 'top 75%',
+        once: true,
+        onEnter: () => tl.play(),
+      })
+
+      // Subtle parallax on the image while scrolling
+      gsap.fromTo(
         '[data-img]',
-        { scale: 1.35 },
-        { scale: 1.15, duration: 1.6, ease: 'power2.out' },
-        '<'
+        { yPercent: -6 },
+        {
+          yPercent: 6,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: imageWrapRef.current,
+            start: 'top bottom',
+            end: 'bottom top',
+            scrub: true,
+          },
+        }
       )
-      .from(
-        '[data-stripe]',
-        { scaleY: 0, transformOrigin: 'top center', duration: 0.9, stagger: 0.12 },
-        '-=0.8'
-      )
-      .from('[data-scroll]', { y: 20, opacity: 0, duration: 0.7 }, '-=0.4')
-      .add(() => arrowTween.restart())
-
-    const play = () => tl.restart()
-    const reset = () => {
-      tl.pause(0)
-      arrowTween.pause(0)
-    }
-
-    // Replay every time the hero comes into view (scrolling down or back up)
-    ScrollTrigger.create({
-      trigger: sectionRef.current,
-      start: 'top 75%',
-      end: 'bottom top',
-      onEnter: play,
-      onEnterBack: play,
-      onLeave: reset,
-      onLeaveBack: reset,
     })
 
-    // Subtle parallax on the image while scrolling
-    gsap.fromTo(
-      '[data-img]',
-      { yPercent: -6 },
-      {
-        yPercent: 6,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: imageWrapRef.current,
-          start: 'top bottom',
-          end: 'bottom top',
-          scrub: true,
-        },
-      }
-    )
-  })
-
-  return () => mm.revert()
-}, [])
+    return () => mm.revert()
+  }, [])
 
   // Scroll to whatever section comes right after the Hero (no id needed)
   const scrollToNext = () => {
