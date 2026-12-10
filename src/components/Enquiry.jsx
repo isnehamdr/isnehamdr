@@ -198,7 +198,7 @@ const Enquiry = () => {
       <div className="relative mx-auto grid max-w-[1400px] grid-cols-1 gap-10 px-5 sm:px-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1fr)] lg:items-center lg:gap-14 lg:px-12 xl:gap-20 xl:px-16 2xl:max-w-[1600px]">
         {/* Left: heading + contact details */}
         <div>
-          <h2 className="marcellus-regular text-[clamp(2rem,4.4vw,4.5rem)] leading-tight">
+          <h2 className="marcellus-regular text-[clamp(1.85rem,4.4vw,3.5rem)] leading-[1.1]">
             <MaskedWords text="Ready To Plan Your Nepal Trip?" />
           </h2>
           <p

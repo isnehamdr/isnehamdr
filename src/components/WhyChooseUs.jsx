@@ -178,7 +178,7 @@ const WhyChooseUs = () => {
 
         {/* Content */}
         <div className="flex flex-col items-start px-5 sm:px-8 lg:px-0">
-          <h2 className="marcellus-regular text-[clamp(2rem,4.4vw,4.5rem)] leading-tight text-[#04653b]">
+          <h2 className="marcellus-regular text-[clamp(1.85rem,4.4vw,3.5rem)] leading-[1.1] text-[#04653b]">
             <MaskedWords text="Why Choose Able Travels" />
           </h2>
 
