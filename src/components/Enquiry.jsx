@@ -4,12 +4,14 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 gsap.registerPlugin(ScrollTrigger)
 
+
+
 /* 👉 Replace with the real Able Travels details */
-const WHATSAPP_NUMBER = '9779800000000' // country code + number, digits only
-const PHONE_DISPLAY = '+977 980-0000000'
-const PHONE_HREF = 'tel:+9779800000000'
-const EMAIL = 'info@abletravels.com'
-const ADDRESS = 'Nepal'
+const WHATSAPP_NUMBER = '9779765045226' // country code + number, digits only
+const PHONE_DISPLAY = '+977 9764596098'
+const PHONE_HREF = '9779764596098'
+const EMAIL = 'abletravels297@gmail.com'
+const ADDRESS = 'Paknajol Marg, Thamel-16, kathmandu Nepal'
 
 const WHATSAPP_HREF = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   'Hello! I would like to plan a trip with Able Travels.'
@@ -322,7 +324,7 @@ const Enquiry = () => {
                     autoComplete="tel"
                     value={form.phone}
                     onChange={update}
-                    placeholder="+1 555 000 000"
+                    placeholder="+977 98xxxxxxx"
                     className={inputBase}
                     {...ariaFor('phone')}
                   />

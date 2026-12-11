@@ -314,8 +314,8 @@ const Hero = () => {
             >
               Known for its breathtaking natural scenery, rich culture, and majestic mountains,
               Nepal is often referred to as the{' '}
-              <span className="text-[#04653b]">Land of the Himalayas</span> and{' '}
-              <span className="text-[#04653b]">the "Roof of the World"</span>.
+              <span className="text-gray-500">Land of the Himalayas</span> and{' '}
+              <span className="text-gray-500">the "Roof of the World"</span>.
             </p>
           </div>
         </div>

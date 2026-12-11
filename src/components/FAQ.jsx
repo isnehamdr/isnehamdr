@@ -185,7 +185,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 gsap.registerPlugin(ScrollTrigger)
 
 /* 👉 Replace WhatsApp number with the real one (same as BackToTop.jsx) */
-const WHATSAPP_NUMBER = '9779800000000'
+const WHATSAPP_NUMBER = '9779862443223'
 const WHATSAPP_HREF = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   'Hello! I have a question about travelling with Able Travels.'
 )}`

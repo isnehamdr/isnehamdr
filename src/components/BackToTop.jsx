@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 
 // 👉 Change to your WhatsApp number: country code + number, digits only (no + or spaces)
-const WHATSAPP_NUMBER = "9779800000000";
+const WHATSAPP_NUMBER = "9779765045226";
 const WHATSAPP_MESSAGE = "Hello! I would like to know more about your travel packages.";
 
 const BackToTop = () => {

@@ -8,6 +8,7 @@ import Testimonials from '../components/Testimonials'
 import WhyChooseUs from '../components/WhyChooseUs'
 import Enquiry from '../components/Enquiry'
 import FAQ from '../components/FAQ'
+import KeyFacts from '../components/KeyFacts'
 
 const HomePage = () => {
   return (
@@ -15,9 +16,9 @@ const HomePage = () => {
     
     <Hero/>
     <Organizeyourtrip/>
-    
     <Packages/>
     <WhyChooseUs/>
+    <KeyFacts/>
      <Gallery/>
     <Accommodation/>
     <Testimonials/>

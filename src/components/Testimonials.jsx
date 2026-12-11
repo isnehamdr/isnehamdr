@@ -370,42 +370,45 @@ gsap.registerPlugin(ScrollTrigger);
   <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet" />
 */
 
-const TESTIMONIALS = [
+
+ const TESTIMONIALS = [
   {
-    name: "Fandhitya Gio",
-    role: "Russian Tourist",
-    image: "https://i.pravatar.cc/150?img=12",
+    name: "Sujan Shrestha",
+    role: "Trekker from Kathmandu",
+    initial: "S",
     rating: 4,
     text: "This platform is very helpful because there are many beautiful destinations there and this platform really help me in finding beautiful destinations and also very good accommodations",
   },
   {
-    name: "Mamud Udin",
-    role: "Russian Tourist",
-    image: "https://i.pravatar.cc/150?img=33",
+    name: "Binod Tamang",
+    role: "Tourist from Pokhara",
+    initial: "B",
     rating: 4,
     text: "This platform is very helpful because there are many beautiful destinations there and this platform really help me in finding beautiful destinations and also very good accommodations",
   },
   {
-    name: "Setyaji Ramawah",
-    role: "American Tourist",
-    image: "https://i.pravatar.cc/150?img=15",
+    name: "Anjali Gurung",
+    role: "Traveler from Lalitpur",
+    initial: "A",
     rating: 5,
     text: "This platform is very helpful because there are many beautiful destinations there and this platform really help me in finding beautiful destinations and also very good accommodations",
   },
   {
-    name: "Sara Lindqvist",
-    role: "Swedish Tourist",
-    image: "https://i.pravatar.cc/150?img=47",
+    name: "Prakriti Adhikari",
+    role: "Tourist from Chitwan",
+    initial: "P",
     rating: 5,
     text: "Planning my trip was effortless. I found hidden places I would never have discovered on my own, and every stay was exactly as described.",
   },
   {
-    name: "Arjun Mehta",
-    role: "Indian Tourist",
-    image: "https://i.pravatar.cc/150?img=52",
+    name: "Rajan Karki",
+    role: "Traveler from Dharan",
+    initial: "R",
     rating: 4,
     text: "Great selection of destinations and very reliable accommodations. Booking was quick and the support team answered all my questions.",
   },
+
+
 ];
 
 const prefersReducedMotion = () =>
@@ -637,13 +640,18 @@ export default function Testimonials() {
                   }`}
                 >
                   <header className="flex items-center gap-4">
-                    <img
+                    {/* <img
                       src={t.image}
                       alt={t.name}
                       draggable="false"
                       loading="lazy"
                       className="h-14 w-14 flex-none rounded-full object-cover sm:h-16 sm:w-16 2xl:h-[72px] 2xl:w-[72px]"
-                    />
+                    /> */}
+<div className="h-14 w-14 flex-none rounded-full object-cover sm:h-16 sm:w-16 2xl:h-[58px] 2xl:w-[58px] text-2xl bg-[#e58c0c] flex items-center justify-center text-white font-bold">
+  {t.initial}
+</div>
+
+
                     <div className="min-w-0">
                       <h3 className="truncate text-xl text-neutral-900 sm:text-2xl">
                         {t.name}
